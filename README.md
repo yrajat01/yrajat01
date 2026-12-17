@@ -32,7 +32,7 @@ Building reliable applications, solving problems, and learning by shipping.
 
 **Languages**
 
-![Java](https://img.shields.io/badge/Java-161616?style=for-the-badge&logo=openjdk&logoColor=white)
+![Java](https://img.shields.io/badge/Java-161616?style=for-the-badge&logo=openjdk&logoColor=red)
 ![Python](https://img.shields.io/badge/Python-161616?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-161616?style=for-the-badge&logo=javascript&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-161616?style=for-the-badge&logo=cplusplus&logoColor=white)
