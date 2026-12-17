@@ -16,4 +16,4 @@
 .enter{animation:enter .22s cubic-bezier(.2,0,0,1) backwards;animation-delay:var(--d,0s)}
 .cell{animation:enter .22s cubic-bezier(.2,0,0,1) backwards;animation-delay:var(--d,0s)}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
-</style><text class="display ink" x="2" y="30" font-size="22" letter-spacing="-0.15">Pinned repositories</text><text class="ui6 primary" x="671.1" y="29" font-size="14">View all repositories</text><g class="ico" transform="translate(810.0,14.0) scale(0.667)" style="color:var(--primary)"><path d="M5 12h14M13 6l6 6-6 6"/></g></svg>
+</style><text class="display ink" x="2" y="30" font-size="22" letter-spacing="-0.15">Pinned repositories</text><text class="ui6 primary" x="659.6" y="29" font-size="14">View all 6 repositories</text><g class="ico" transform="translate(810.0,14.0) scale(0.667)" style="color:var(--primary)"><path d="M5 12h14M13 6l6 6-6 6"/></g></svg>
