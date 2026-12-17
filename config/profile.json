@@ -1,0 +1,42 @@
+{
+  "username": "yrajat01",
+  "heading": "Building backend systems in Python and Java.",
+  "intro": "I'm a B.Tech CSE student at MMMUT, Gorakhpur. I build APIs and the web apps around them, and I'm working toward software engineering placements.",
+  "stack": [
+    ["Backend", ["Python", "Java", "FastAPI", "Flask", "Node.js", "Express"]],
+    ["Frontend", ["JavaScript", "React", "Tailwind CSS", "Leaflet"]],
+    ["Data and tools", ["PostgreSQL", "MongoDB", "SQLite", "Firebase", "Git"]]
+  ],
+  "focus": [
+    {
+      "icon": "bolt",
+      "title": "Currently shipping",
+      "text": "Chakravyuh-AI, a predictive cash-out hotspot engine for Smart India Hackathon 2026."
+    },
+    {
+      "icon": "terminal",
+      "title": "Practicing",
+      "text": "Data structures and algorithms in Java, plus beginner data science and machine learning."
+    }
+  ],
+  "projects": [
+    {
+      "repo": "GreenBin",
+      "text": "Smart waste collection for TechPreneur 2026, with live tracking and route optimization.",
+      "language": "JavaScript",
+      "color": "#f1e05a"
+    },
+    {
+      "repo": "Chakravyuh-AI",
+      "text": "Predictive cash-out hotspot engine for Smart India Hackathon 2026.",
+      "language": "HTML",
+      "color": "#e34c26"
+    },
+    {
+      "repo": "GuideNext",
+      "text": "AI-powered matchmaking for PM internships, built with Flask and the Gemini API.",
+      "language": "HTML",
+      "color": "#e34c26"
+    }
+  ]
+}
